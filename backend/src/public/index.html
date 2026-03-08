@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Neo4j Graph API</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f0f2f5; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #4287f5; }
+        .endpoint { background: #f8f9fa; padding: 15px; margin: 15px 0; border-left: 4px solid #4287f5; border-radius: 4px; }
+        code { background: #e9ecef; padding: 2px 5px; border-radius: 3px; }
+        .btn { display: inline-block; padding: 10px 20px; background: #4287f5; color: white; text-decoration: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🔗 Neo4j Graph API</h1>
+        <p>Your graph database API is running!</p>
+        
+        <h2>📡 Available Endpoints:</h2>
+        
+        <div class="endpoint">
+            <strong>GET</strong> <code>/api/graph</code> - Get all nodes and relationships
+            <br><a href="/api/graph" target="_blank" class="btn">Try it</a>
+        </div>
+        
+        <div class="endpoint">
+            <strong>GET</strong> <code>/api/search?query=text</code> - Search nodes
+        </div>
+        
+        <div class="endpoint">
+            <strong>GET</strong> <code>/api/nodes/{id}</code> - Get node details
+        </div>
+        
+        <div class="endpoint">
+            <strong>GET</strong> <code>/api/stats</code> - Get statistics
+            <br><a href="/api/stats" target="_blank" class="btn">Try it</a>
+        </div>
+        
+        <h2>🔌 Neo4j Browser</h2>
+        <p>Access at: <a href="http://localhost:8747" target="_blank">http://localhost:8747\</a\>\</p\>
+        <p>Username: <code>neo4j</code><br>Password: <code>password123</code></p>
+        <a href="http://localhost:8747" target="_blank" class="btn">Open Neo4j Browser</a>
+    </div>
+</body>
+</html>

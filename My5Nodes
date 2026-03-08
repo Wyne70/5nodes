@@ -1,0 +1,20 @@
+# TODO List
+
+## Task: Run documentation, API, and Neo4j with `npm run dev`
+
+- [x] 1. Understand the current project structure
+- [x] 2. Create root package.json with concurrently dependency
+- [x] 3. Add npm scripts to run all services
+- [x] 4. Update backend to serve documentation
+- [x] 5. Test the setup with `npm run dev`
+
+## Steps Completed:
+- Analyzed backend, frontend, and docker-compose configuration
+- Created root package.json with concurrently to run all services
+- Updated backend/app.js to serve documentation from public/index.html
+- Verified all services are running:
+  - Documentation: http://localhost:5000/
+  - API: http://localhost:5000/api
+  - Frontend: http://localhost:3000
+  - Neo4j: http://localhost:8747
+

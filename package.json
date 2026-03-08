@@ -1,0 +1,18 @@
+{
+  "name": "5-nodes-app",
+  "version": "1.0.0",
+  "description": "Full stack application with Neo4j, Backend API, and Frontend",
+  "scripts": {
+    "dev": "concurrently \"npm run docker:up\" \"npm run backend\" \"npm run frontend\"",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "stop": "docker-compose down"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
